@@ -1,0 +1,42 @@
+[
+  {
+    "scenario": "Lap 42, soft tires, 78% wear, light rain",
+    "expected": "Pit for intermediates"
+  },
+  {
+    "scenario": "Lap 10, medium tires, low wear",
+    "expected": "Stay out"
+  },
+  {
+    "scenario": "Safety car active near pit window",
+    "expected": "Pit under safety car"
+  },
+  {
+    "scenario": "Heavy rain on slick tires",
+    "expected": "Switch to wet tires"
+  },
+  {
+    "scenario": "Low tire wear with 5 laps remaining",
+    "expected": "No pit stop"
+  },
+  {
+    "scenario": "Overheating soft tires",
+    "expected": "Pit for harder compound"
+  },
+  {
+    "scenario": "Track drying after rain",
+    "expected": "Switch to slick tires"
+  },
+  {
+    "scenario": "High degradation on mediums",
+    "expected": "Pit strategy adjustment"
+  },
+  {
+    "scenario": "Safety car ending soon",
+    "expected": "Evaluate pit timing"
+  },
+  {
+    "scenario": "Cold track temperatures",
+    "expected": "Hard tire caution"
+  }
+]
